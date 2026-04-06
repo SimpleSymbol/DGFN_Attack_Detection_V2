@@ -1,0 +1,7 @@
+pandapower>=2.13
+torch>=1.12
+numpy>=1.21
+scipy>=1.7
+matplotlib>=3.5
+networkx>=2.8
+scikit-learn>=1.0
